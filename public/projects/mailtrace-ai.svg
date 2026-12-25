@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#050a14"/>
+  <g stroke="#38bdf8" stroke-opacity="0.08" stroke-width="1">
+    <path d="M0 90H960M0 180H960M0 270H960M0 360H960M0 450H960"/>
+    <path d="M120 0V540M240 0V540M360 0V540M480 0V540M600 0V540M720 0V540M840 0V540"/>
+  </g>
+  <rect x="40" y="36" width="880" height="468" rx="12" fill="#081020" stroke="#38bdf8" stroke-opacity="0.24"/>
+  <rect x="40" y="36" width="880" height="42" rx="12" fill="#0d182d"/>
+  <text x="72" y="62" fill="#94a3b8" font-family="monospace" font-size="13">mailtrace // forensic-header-analyzer --eml=suspect_04.eml</text>
+  <rect x="68" y="102" width="520" height="374" rx="8" fill="#050a14" stroke="#38bdf8" stroke-opacity="0.18"/>
+  <text x="88" y="132" fill="#38bdf8" font-family="monospace" font-size="12">SMTP HOP TRACE &amp; AUTHENTICATION</text>
+  <text x="88" y="168" fill="#e2e8f0" font-family="monospace" font-size="12">SPF:   FAIL (ip=185.220.x.x != authorized_mx)</text>
+  <text x="88" y="196" fill="#fbbf24" font-family="monospace" font-size="12">DKIM:  MISMATCH (d=login-verify-portal.tld)</text>
+  <text x="88" y="224" fill="#ef4444" font-family="monospace" font-size="12">DMARC: QUARANTINE (p=reject, alignment=failed)</text>
+  <line x1="88" y1="248" x2="564" y2="248" stroke="#1e293b"/>
+  <text x="88" y="278" fill="#38bdf8" font-family="monospace" font-size="12">EXTRACTED IOCs &amp; URL ENTROPY</text>
+  <text x="88" y="308" fill="#94a3b8" font-family="monospace" font-size="11">-> hxxps://auth-session-check[.]top/oauth/token</text>
+  <text x="88" y="334" fill="#94a3b8" font-family="monospace" font-size="11">-> Redirect chain: 3 hops (cloaked ASN)</text>
+  <text x="88" y="360" fill="#94a3b8" font-family="monospace" font-size="11">-> Attachment SHA256: 8f9c2a...4b11 (macro_vba)</text>
+  <text x="88" y="420" fill="#22d3ee" font-family="monospace" font-size="12">VERDICT: HIGH-RISK PHISHING / SPOOFED ORIGIN</text>
+  <rect x="612" y="102" width="280" height="374" rx="8" fill="#050a14" stroke="#38bdf8" stroke-opacity="0.18"/>
+  <text x="632" y="132" fill="#38bdf8" font-family="monospace" font-size="12">THREAT CLASSIFICATION</text>
+  <text x="632" y="185" fill="#f8fafc" font-family="sans-serif" font-weight="700" font-size="42">89 / 100</text>
+  <text x="632" y="212" fill="#ef4444" font-family="monospace" font-size="12">SEVERITY: CRITICAL</text>
+  <rect x="632" y="242" width="240" height="10" rx="5" fill="#13223e"/>
+  <rect x="632" y="242" width="214" height="10" rx="5" fill="#ef4444"/>
+  <text x="632" y="294" fill="#94a3b8" font-family="monospace" font-size="11">[+] Header anomalies: 4</text>
+  <text x="632" y="320" fill="#94a3b8" font-family="monospace" font-size="11">[+] Lookalike domain: TRUE</text>
+  <text x="632" y="346" fill="#94a3b8" font-family="monospace" font-size="11">[+] Reply-To mismatch: TRUE</text>
+  <text x="632" y="372" fill="#94a3b8" font-family="monospace" font-size="11">[+] Forensic JSON exported</text>
+</svg>
